@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_repository": "TrevizamNetwork001/backup-manager-v2-",
-  "version": "2.6.99",
-  "tag": "v2.6.99",
-  "commit": "7fe2b96e053ab1e13b2691a9cf33ac64a714a297"
+  "version": "2.6.100",
+  "tag": "v2.6.100",
+  "commit": "bd13c9bd9ad7643ff02a54e07d76b2017fae861f"
 }
